@@ -311,7 +311,7 @@
                     <span id="ny-tz-label" class="text-[#756A5D] dark:text-[#A4B6A6]">NYC:</span>
                     <span id="live-clock-est" class="font-bold text-[#2A241E] dark:text-[#F7F4EE]">--:--:--</span>
                 </div>
-                <div id="market-session-pill" class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-950 text-amber-300 border border-amber-700/50">WEEKEND CLOSE (PASAR TUTUP)</div>
+                <div id="market-session-pill" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-950 text-sprout border border-emerald-700/50">LIVE SESSION ACTIVE</div>
 
                 <!-- Dark Mode / Light Mode Switcher Button -->
                 <button id="theme-toggle" onclick="toggleFinvizTheme()" class="flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono font-bold transition-all border border-[#E5DFD5] dark:border-[#2C3E2F] bg-[#FAF7F2] dark:bg-[#19241B] text-[#2A241E] dark:text-[#F7F4EE] hover:bg-[#EBE5DA] dark:hover:bg-[#223124] cursor-pointer shadow-sm" title="Toggle Dark/Light Mode">
@@ -330,7 +330,7 @@
                 <div class="space-y-1.5 max-w-3xl">
                     <div class="inline-flex items-center gap-2 px-3 py-0.5 rounded-full text-[11px] font-mono bg-[#A8522A]/10 dark:bg-[#D97343]/15 text-[#A8522A] dark:text-[#D97343] border border-[#A8522A]/20 font-bold">
                         <span class="w-2 h-2 rounded-full bg-[#A8522A] dark:bg-[#D97343] animate-pulse"></span>
-                        <span>Stefan Jansen (3rd Ed) &middot; Marcos L&oacute;pez de Prado &middot; Database: <b class="font-mono text-[#2A241E] dark:text-[#F7F4EE]">Sunday, 27 December 2026 · 23:33 WIB</b></span>
+                        <span>Stefan Jansen (3rd Ed) &middot; Marcos L&oacute;pez de Prado &middot; Database: <b class="font-mono text-[#2A241E] dark:text-[#F7F4EE]">Monday, 28 December 2026 · 03:57 WIB</b></span>
                     </div>
                     <h1 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold tracking-tight text-[#2A241E] dark:text-[#F7F4EE] leading-tight">
                         Machine Learning for Trading &middot; <span class="italic font-normal">Tri-Asset Terminal</span>
@@ -361,8 +361,8 @@
                         <span class="text-[9px] uppercase px-1 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-bold">Live</span>
                     </div>
                     <div class="mt-1.5 flex items-baseline justify-between font-mono">
-                        <div id="live-btc" class="text-base font-extrabold text-[#2A241E] dark:text-[#F7F4EE] font-mono">$49,875</div>
-                        <div id="live-btc-chg" class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.20%</span></div>
+                        <div id="live-btc" class="text-base font-extrabold text-[#2A241E] dark:text-[#F7F4EE] font-mono">$49,833</div>
+                        <div id="live-btc-chg" class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+0.84%</span></div>
                     </div>
                 </div>
 
@@ -376,7 +376,7 @@
                     </div>
                     <div class="mt-1.5 flex items-baseline justify-between font-mono">
                         <div id="live-eth" class="text-base font-extrabold text-[#2A241E] dark:text-[#F7F4EE] font-mono">$1,595</div>
-                        <div id="live-eth-chg" class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.25%</span></div>
+                        <div id="live-eth-chg" class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.00%</span></div>
                     </div>
                 </div>
 
@@ -798,7 +798,7 @@
                     
         <div class="flex justify-between py-1.5 border-b border-[#E5DFD5]/70 dark:border-[#2C3E2F]/80 text-[11px] font-mono">
             <span class="text-[#756A5D] dark:text-[#A4B6A6]">Harga BTC Live</span>
-            <span class="font-bold text-[#2A241E] dark:text-[#F7F4EE]">$49,875</span>
+            <span class="font-bold text-[#2A241E] dark:text-[#F7F4EE]">$49,833</span>
         </div>
         
         <div class="flex justify-between py-1.5 border-b border-[#E5DFD5]/70 dark:border-[#2C3E2F]/80 text-[11px] font-mono">
@@ -808,7 +808,7 @@
         
         <div class="flex justify-between py-1.5 border-b border-[#E5DFD5]/70 dark:border-[#2C3E2F]/80 text-[11px] font-mono">
             <span class="text-[#756A5D] dark:text-[#A4B6A6]">Momentum 20D</span>
-            <span class="font-bold text-[#2A241E] dark:text-[#F7F4EE]">+5.2%</span>
+            <span class="font-bold text-[#2A241E] dark:text-[#F7F4EE]">+4.9%</span>
         </div>
         
         <div class="flex justify-between py-1.5 border-b border-[#E5DFD5]/70 dark:border-[#2C3E2F]/80 text-[11px] font-mono">
@@ -1078,38 +1078,6 @@
                         <tbody id="finviz-table-body" class="divide-y divide-linen-200 font-sans">
                             
         <tr data-cat="kripto" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 00:30</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-rose-100 text-rose-900 border-rose-200">BTC 🪙</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">CoinDesk</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="kripto" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 19:06</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-rose-100 text-rose-900 border-rose-200">BTC 🪙</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWG9JRDd5Rk5Jd2JmeFlST0xReVhMOGRzYW5EaVZkLUV5QVV0SUhpUTVHRlF0bGZhQXFOTE1mblhCSkw2MGJCX3BhLUQ5bEkzZkFXTDExbkRmd1h2alhkM0tIUEpCd3VtQnJRUmhUQXFVM0dmWE9xSlFlbHNGeUllZUNLNVp3ZkVLY3FPRXdabW56R3lxUWVNMjZiQnYzd2F4M21nbDJLWGQzT3RwM3ZGUFVyUkF2WDdTR2dUSXY1QUJNRUJnT05zVU5udmFLMVhmYVhySWpualVoNGY2TW1DY2MxLVdqZkdZSUE?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">TradingView</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="kripto" class="hover:bg-linen-100/90 transition-colors group">
             <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 17:53</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-rose-100 text-rose-900 border-rose-200">BTC 🪙</span>
@@ -1138,6 +1106,22 @@
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
                 <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">The Motley Fool</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="kripto" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">28 Dec 01:59</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-rose-100 text-rose-900 border-rose-200">BTC 🪙</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">The Block</span>
             </td>
         </tr>
     
@@ -1173,19 +1157,19 @@
             </td>
         </tr>
     
-        <tr data-cat="emas" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 14:39</td>
+        <tr data-cat="kripto" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 23:46</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-amber-100 text-amber-900 border-amber-200">XAU 🟡</span>
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-rose-100 text-rose-900 border-rose-200">BTC 🪙</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxObFU4VHZZWUVVOGdQZnM4TG9tQU9sTmRURmlZVldvU2ZUby1RaE4wWndCSlVqTmlEVWNQMmp3dXRWMGFMYjdJQUlkeUxMNkc5YjVwOFBUVFRRaTRJbEhDODhqZkh2Smtja05wTjdBcXgya2RHekQwbnlJZ0VBTlAtTFV1RlZIdEZnb185ZVpPeDZBZVlNdEM4a3RuSE5RSHRjeVBJNnlkWdIBrAFBVV95cUxOZlNCOWlQTzVpcmM2MDU2TkpGZWFWbmRCcS1wZkowaEJlY1VJdXpqdHpfVllLNDZIQWJJMThLMWpHYmljWldjZjZBaTZTOVBVcE9xTUJxdnZqdXlMbTJndmVrdGxtSlZnZTRaZUxoZDcxeFFvbmRfb1g1T1F5NFFCVFFRVGJIUE5QUTBELTQzdDV4MkRnWjJUM3RyMnFKNVU0NVEzczhhZmh5cG9P?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Gold could make a stunning comeback next year: Here's what forecasts say</span>
+                <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEdQOG5tX3ZYdkxhZUgwMzBYQjM3Q1VUOWwxbzMzQWJ6c0liYUJiUXZPVE1HOHdrUkxXTk1zTlNmbllsU3FzOE82UHlSYWpOeTlJcDVCRXZ6NnMzVjdkTHVDaU5qZDA2TjBIYU1wVS1tYVBWOGx2WjBFOGZteDVWampKaE9TTHhTZzIxQQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Solana Price Climbs To $60.65 As Broad Crypto Market Rally</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Mathrubhumi English</span>
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">MarketForces Africa</span>
             </td>
         </tr>
     
@@ -1254,6 +1238,22 @@
         </tr>
     
         <tr data-cat="emas" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 04:58</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-amber-100 text-amber-900 border-amber-200">XAU 🟡</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hT3hFTEstRXBaRUNWQ0NITm80Q0pVS0tOaXhEZXVCWF93MGhBaFNVOVRLamxfZElqVEx0S1hKaUhkbGx6aWY0R2Ywaw?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Silver Price Today: Live Spot Price Per Ounce</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">SD Bullion</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="emas" class="hover:bg-linen-100/90 transition-colors group">
             <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 23:08</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-amber-100 text-amber-900 border-amber-200">XAU 🟡</span>
@@ -1266,22 +1266,6 @@
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
                 <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">The Edge Malaysia</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="minyak" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 11:50</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-stone-200 text-stone-800 border-stone-300">WTI 🛢️</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">The Economic Times</span>
             </td>
         </tr>
     
@@ -1334,18 +1318,34 @@
         </tr>
     
         <tr data-cat="minyak" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">25 Dec 23:57</td>
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 20:09</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-stone-200 text-stone-800 border-stone-300">WTI 🛢️</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVY3RWdLY082Q013ZXJCODVJdGV2NnpfZWlNT2hlZWsxR3Z5WktpNUkyN0lBd0pmNFd2dUxmTDAzQWNkMGY1RnBkT1JRcUkwQUQ0VHN2VjVIM21mTDBXVk9ha19obWRBSHdsX05NbnNWcEVxVXI0Y2ZfVHFLcm9sdDRtUFAyZkJGMXpLX0FRUUZrMUdrVmJONmdTMTF6UXNHcUQ0dDRxVVRmZlQyZkhmcmln?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Morgan Stanley Maintains Oil Price Forecasts and Predicts Slow Recovery in Supply</span>
+                <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnNlTGNOUGQ1TFhnU2hBQ1hyTXROZUN4U0lqU3dfcWZ5OXJ4UVNCcGxSSm1UM1k1N3FnUXR1YVN1cmYwelRhdWc3V283cWltQ0hwdmNEdGNHLURYUk1YWTdkX3hPX0duQUNDRGcwRExrRkxwazNZUkExdlBuSmUxbmRldERYLWdic1dROGhCTEZVeWh2R2hsaTF3MXVjSXNt?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>The price of oil and gas saw wild fluctuations in 2026</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">EnergyNow.com</span>
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">NPR</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="minyak" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 23:12</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-stone-200 text-stone-800 border-stone-300">WTI 🛢️</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5URjR3V2dXcTRfOUx3ZDRLUnAyMkxGdVliaVdCR0tteE9JS2ZGWWZlVWhXbjNVSHFvcnM1UXVsQVZHQzdUT1VLN2ZGRlBtMFlVdk9qTjJhWjBYTEdIM1U5LWgxUGNpMkNs?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Gold Heads Toward $4,360 as Oil Prices Slide: Forecasts Shaping 2027</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">International Business Times</span>
             </td>
         </tr>
     
@@ -1366,22 +1366,6 @@
         </tr>
     
         <tr data-cat="dollar" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 15:25</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-blue-100 text-blue-900 border-blue-200">USD 💵</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9NcEZUM2RoaWN2RVEtM0ItbGdzOUt4d042THZmcnRiT2JiV2pFdTRwZlVyNjVhMWZqSDdmSU1YY1YxS0dLYlJjY29Sa3VDanlfS3VoSnN2cFI0d1MycG10Tk5jWkttT2RqZzVBMGNBZHNvekY3SFE?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Euro Tests Break Below 1.07 Dollars as U.S. Long-Term Yields Near 5% Stall Dollar Buying</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">BigGo Finance</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="dollar" class="hover:bg-linen-100/90 transition-colors group">
             <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 22:33</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-blue-100 text-blue-900 border-blue-200">USD 💵</span>
@@ -1398,18 +1382,18 @@
         </tr>
     
         <tr data-cat="dollar" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 09:30</td>
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 23:52</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-blue-100 text-blue-900 border-blue-200">USD 💵</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFc5dGZtdU1veXptQ1ZMOUZMTjNMdlViNUZJcm1fc3RNMU1Lb1ZZODhvYWFBblN6bW1QYVE1RTZHM0d1b29Mems3NF9FVF9Qa1FJTHlIRDFSb2RRUk5aYTFUVjY1M2FCdDBCenZ6RGg2azVQRDRoT1FFdThFVlpjcjRfRE40azZlLW5PRExWT1hsOFQzUWc3WHJHZGZYVWdOQWJwNg?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Gold Analysis: Is XAU/USD Heading for a Bearish Year-End?</span>
+                <a href="https://news.google.com/rss/articles/CBMikgJBVV95cUxOVl9ucUl1YW9BY1BPTllrR2RwN3JqNVRuQkFja1ZDcDYxT3ItUUFEV1IzbTZLam9wQ09tckpmWURzd194LW4zYndOSnlaM2p1b0RIcWNzVjdHRUk2QkVRb29sWjJoakZlYlU1WnZjaXRmaXFheVpQdkV2MmN2UlJlRU1JYkN5c1lfbzh0eHh2LTBHdXFQakFwRHNVUEFYVnhxaVlIdXZFamdncll4dGl1OG92dW96NVRQN2FtNThETXVCeTRZWXhFa0RCQ3piWW9kSWlXSEZERU5XWVN6aE5YYjJubTBheENmVVNpbnRYNE05dGVjaXhuYWY3QjkwTGE4Ui1LdVp6X3JTUmdPbkFxaTFR0gGXAkFVX3lxTE9YcGxhZTBtWUhlUV83U1FQbHpwRGh0Nmg0QWhBTldUQy0yb2NtZTNJSUEzWjNucnBxRl9sR1pfdnRSMHViYmVhTHpjVUZxcjdhNmdJWE9fcFZpV1d6YUdkWDRKY0JneGlncVFjMVgyblA4UFBjUmlObVBJamdxNC1zeG9xUldOdDFWUUN2UXk3Z21ubDVNY0hBZG1lVU9qX2F1dEdHZURNbjR0ZGtmUFdUcGxPbVJYaEhOU3EyamhCWVZ2a3NGNHl6eGV5dHNvazNUNDNUZ0h6Qmg2ZTJYMzNsN0hhVUg0QWFqWFV6bmFsMHJoZ3ZzYWJORnZfZWRTWGQxMVJwOUMyNVp1SEZ4QS1oc0hiMHRDQQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Forex.com</span>
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Livemint</span>
             </td>
         </tr>
     
@@ -1430,18 +1414,34 @@
         </tr>
     
         <tr data-cat="dollar" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 06:46</td>
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 12:18</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-blue-100 text-blue-900 border-blue-200">USD 💵</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxONmpaYzM1VVhWTjdLUGxEVzR5YWxoQkVNTzAtSWF4dy1EU3JGZ0xiTXVnUlY4Q2txejlmNlYxUXFOdUhVdGF5djRESUpCZVdYMmplOWpiXzlGVXNyU0luYTF1N0N4Z3JZUDg1SWw3U1c3cmxTUUZWWXMzUEk1QVZPMjFQdk1ILS0xM3ZfNVd2WHhQQm93X2V0X2Y3UzFFRXBHUWV4bUZYSEVfN016TnNuSlVIcmdNVTdjRXc?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>US Dollar Forecast: DXY Seven-Week Rally Faces Make-or-Break Resistance</span>
+                <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVJlRHA4TnpGOHZoOThmdnpyRDM0c2txcm1rZXVTQzYtQ2N1NXI1TlN0dkk3UGlaSzM4SVV1dmxYcnZXZWdCbkdSMVB6ZFBFd1QyOVdpbVo4dkNGUUVjMUxONmszY1U4R08yUlF0SGRFX0hpUWQ2QzR2Slc3NXpoNGdDNzQ3UFJEZmhjbGpSLTZYYmw4NkRDS1FucDMxcU1SVThNb2tFSmNrNFY5MURzSVltYw?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
                 <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">www.stonex.com</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="dollar" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">28 Dec 01:00</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-blue-100 text-blue-900 border-blue-200">USD 💵</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Gold Bears May Be Running Out of Road Ahead of US PCE</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Forex.com</span>
             </td>
         </tr>
     
@@ -1462,22 +1462,6 @@
         </tr>
     
         <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 16:30</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQUjcycnJiZ1FoMERHNEVWMk5hOWRTOUVtajJ4WFdDMm92NWhuT0ZoZHJJLTBibEtCSDN2TWZxSU1VMm1WNVpkdTg3S1VZNmNLd1lnQXhkRkFKZzVEdW8zd1pzNTd3MjdsV29EZEtMR2FrbmFDZUZ6bmRHY0U0T3Y4Q09IYlQ4MUlWLUxQRWxrQXlTV2VrVlk1VG80N01xUEo2R2RN?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Nasdaq</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
             <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 19:41</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
@@ -1494,29 +1478,13 @@
         </tr>
     
         <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 15:37</td>
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 23:48</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2wzS3BLeFI2ejUzQ0J4SUloM0lRd3FLaEdPSTRIZndDdW8wM2ppOHJ6MlBick8zNm5GWXI1Q3djblE4MGZEbk5TY1JmTlBMODBSZ3pYSTlDWHNFOTBlM2drMVd1RmZsTG1lQjZtcEx3ZkJmNmRtbXpTX0xHZTJCZFFYcGFyLVJQZXhlSXlVdmxmV2o5Z1NUVUNTTDFxWUR3ZFR3R1EtNTY0ZXg4V19xOFRfZnlSUU9RWW1rVjlBQzNtSk0ydGc?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">The Motley Fool</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 18:01</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGRwTy1xNHZUWXFTUGFxZTR1aTlXY284b0R4TnpUdWdWbG5wdkdubm5JTU5ONzgxZ3FER1A2aHFWQVdDWHdLWFc4cWlRQ0dIMUtrWWIyZkw4enlkaGhYd3o3ajZMeU5WVHpFOUpWM3ZDbzdWS1ZGTktWTTJzUVNBSHc0MEh5Sm9QY3UtZWhMT0EzVUhRV0c3TUx2c2tPNklMQ2lkQ2ZrSHQ3TE0?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027</span>
+                <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWp0Ny1FTkx2VS1tZEFEdTRHbzRSeVNzNU4tNW9BYjdmR0hrOVNmOF9SZTZhOGdwdUV5MjhTN0E4Z1Z2dHRNT3kxa2tYNUVsYVAzVzBQLU54em5IQXMwTlFzbzZrc3habkJQSklzOW5aTV9TUk9nbFBHOGQ0TS0zSWVlUUdGMlVFd3hmVHRtdUJzS0o1cHFWMDM5cjN0amRTUEUwYkdKZHNhNWxpbEp3V1VJNElGd2ZjZ1FNeFkwVQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
@@ -1526,13 +1494,29 @@
         </tr>
     
         <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 16:06</td>
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 16:26</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOOUZHb05KcUNxUEJmckZybk1Tbk55LS1nR3EzX0wtb2NrR2VaYVM1cWJiTWxqM3ZsVlNrMndvTWpVQ21QclZtZGNRRXZIV1loN3ZtSld5ZHhPUExnN1Z1VmdTRnM4ZHBHQVdVN2hkcEYzcURUQmJSZ1hoYjF6Q3RNNHhiY3Q5d3I0RmppRk9mNXcyaEtWNmRmOXBheXRoMU1sWlY4RjA5UUg2bkxzeDZxRjB1RlAyUjRtMzNhMGpMcEh3THd2X0h3?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQOWplc0U4VGlBZE9tU0VWOWlmR1p5MFl4empoMmotMFZ1MXFUbU1kVXVlRUlYVDlBdWNYWDRXSTZfNFRhU0d3Z0NGYnBFRW1HdElyaU14RjZYeEpCeWFRWkZGaDh4aTF1YlRuMFl3cFF0UmNaWlQwdUZWQjc5d29LLW9qM0RQSGltQnBnQ1UxQm55ei1URjZrZDRPS3VUQQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
                     <span>Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Yahoo Finance</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">28 Dec 03:15</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjBQempweVNIYVJnRld5NHJDVEx4VlBVWjQyQm5FM0h0ejNQNXlkLWlDb2g3V1RfaXBoSGVBOUpYYi1RbDVzUTZIYkxuU0dmZzhQTUNwVF9CU1o1QXlJaVJha3dwVzRkM192MGN3TFBsVnhLRjJ5MEUtODV3SldOaXVqa0sxM2NGWmZFMlhDMng5bkxXUTh6djNFM3BXOGdxMWFKeEVlVTRyTGhVXzFOc1Aydw?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
@@ -1557,19 +1541,19 @@
             </td>
         </tr>
     
-        <tr data-cat="indonesia" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 17:29</td>
+        <tr data-cat="tech" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 23:38</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-emerald-100 text-emerald-900 border-emerald-200">IHSG 🇮🇩</span>
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-purple-100 text-purple-900 border-purple-200">TECH 💻</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0dzOTQ0U3R3b3Zpd0lPdkpHN2hHRXJiYmdtZlVtY3plc1VZVDNuMG5jTjhubWx6cmNEdEt5WG9VcER0bVoyVVE0QWxOWTBrdHRiSGZ6cFMwUUNtV0U0amY5YnRtVV95Ukx3bGxjMWlOb2ZFaUFpQXBFVVl6VHZldnNWRkE4a3VtWXJaMkRuU3MwMEl3OE5KWjE0dE42LXlLSXVTTFd0Z0hVWnRmTEhjNld1QUpqZ3FfYUxfY21vRks4b1U?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>IHSG Diprediksi Bergerak Terbatas pada Pekan Terakhir 2026, Ini Proyeksinya</span>
+                <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxORzl5T0ZXaXR1TXpoYmZPMmRsRVVIS051enZBeUVqTHZHdDFTOHpuaUdkTlh4QjlZM09hNnp6Rkx6TTY2VENSMUwxbzZUbEFFamotVXd1ZzV4a2N2Y2pxb19EeEtBNzFpRWNwTnJ3QmVic2JxUEhJdjMwX2NEYkNURU1Dc3FyVEo2SG0wcWpB?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Kompas.com</span>
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Nasdaq</span>
             </td>
         </tr>
     
@@ -1602,6 +1586,22 @@
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
                 <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">kontan.co.id</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="indonesia" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">28 Dec 00:11</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-emerald-100 text-emerald-900 border-emerald-200">IHSG 🇮🇩</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDVLT1FIUVoxMjVmcEtjY3plTWtqcUNKbFozQlA3cmlTeEFUZUQxNXBnMS12bGtWbV8wd2NwaWIwMUpmWTQwcGhvTnZSZm91TEpsdl9seFpWd1dXY0lyMlZubTFPRHZZVlYxOVVJSm0yeHpaMDA4M1dENmxqYW1OMFJvYmIwZlNXazQ4NWxsOTRDcEpfMmJVSHlLQ1pWZlNRS1dicG9tNVlibk1lM1BydNIBtgFBVV95cUxOZVllTkZZb1p5TTZ6RHBfM2lpU2U5UDAtS3lXWXRnU1kzOEE3VElzYThaMVI0SWZ3dHdDbE1JNllmanRHWWItbkVXbTJsMm1rZU5MRi16MkZvd2hrU2NTdUxaeWpldmN1cmVmWUloMFltUkNaVlF3M3pwTEVQYXRmOVdrMERHSVAtSXVycEVOdEtReWtTMjM5NVQ0aC1GcVdCQ0ppYjJjQ2k2U0twelRkcDVWMkY3UQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Saham Big Banks Berpeluang Jadi Motor Window Dressing IHSG</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Pontianak Post</span>
             </td>
         </tr>
     
@@ -1654,50 +1654,18 @@
         </tr>
     
         <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 11:32</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Federal Reserve raises interest rates, citing persistent inflation</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Mahomet Daily</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
             <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 17:08</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOSDN2a1BKVWNBMHJBYW5nV1pza2hEb0g3eXhIN20zMHpJMTY2UmdNMHA5cUlwU0FhMEJGWHZ5M2RjZXpiT1gyd19GRVlXUnl0TGJwczFJd2g2elhOQWhrdWx1ZHNPUWRRbkh3WVpkdEdYaTRpNktKZWNjV3BwWHg3YnJCSjBVeTFkc3JHR052OEdiOEFHOGNnVEVIRXp4QkZKbE4ycDBHRGhxX0FoX0NCQQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                <a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxPS1Bsa3NpZ0dDX01JMk1vUG5DbjhYQlcxNlpxNFZhWG51ejYyckdGTkV5WHlXUVp4MkM3bGhtV0pxdzlzUkZoQk9DZExsN3hraE9VNzJLWThGV19tREFfYktIam81ZFhQUzVTS1MzTWRSdlVfdGE2WHBZVFFaaU1FVUxEU3FfaW83YTlXWXZxR1hudFZwelVudnFqQlFCd1ZwMWR4MDZETjlOODhkS0dsNGhMd2p4dnh6Z0cwSkpEOFIzRDZVTlNTdFZsbUxMdEFlcUNMMDZQdWYxSTFBb19QTjZNUWdaVmtpZ2gyaG1EUGstQ0VObURkWXJYa0NTdXNHNGY5SDJoWQ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
                     <span>The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Nasdaq</span>
-            </td>
-        </tr>
-    
-        <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 02:03</td>
-            <td class="py-2.5 px-3 whitespace-nowrap">
-                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
-            </td>
-            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPckhUOTlsU1BWcGJEbEVyUU9vVHpPOF92QklRSmxFTlEzTlo3ZEgxRTJObTZpUVJkd1JJY2R0UTZpbmpFTHZjNXFyZFNEVkI2ZmNhVWR3RDF2UlBIR2dXR3BiU1hiN1E1QmhJcldlRFI3R0hULU5lcjNmZngwRk55M0NIa1BVdmprYUFJ?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Bank of America’s year-end data exposes big U.S. economy surprise</span>
-                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
-                </a>
-            </td>
-            <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">TheStreet</span>
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">The Globe and Mail</span>
             </td>
         </tr>
     
@@ -1718,6 +1686,22 @@
         </tr>
     
         <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">28 Dec 03:44</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost?</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Coinpaper</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
             <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 15:05</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
@@ -1734,18 +1718,34 @@
         </tr>
     
         <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
-            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 14:39</td>
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">26 Dec 16:00</td>
             <td class="py-2.5 px-3 whitespace-nowrap">
                 <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
             </td>
             <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
-                <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
-                    <span>Federal Reserve takes its fight against inflation into 2027</span>
+                <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight</span>
                     <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
                 </a>
             </td>
             <td class="py-2.5 px-3 text-right whitespace-nowrap">
-                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Hürriyet Daily News</span>
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">AP News</span>
+            </td>
+        </tr>
+    
+        <tr data-cat="global" class="hover:bg-linen-100/90 transition-colors group">
+            <td class="py-2.5 px-3 font-mono text-[11px] text-stone-500 whitespace-nowrap">27 Dec 22:59</td>
+            <td class="py-2.5 px-3 whitespace-nowrap">
+                <span class="inline-block px-2 py-0.5 rounded-md font-mono text-[10px] font-bold border bg-linen-200 text-forest-900 border-linen-300">FED 🌐</span>
+            </td>
+            <td class="py-2.5 px-3 font-medium text-xs text-stone-800 leading-snug">
+                <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5" target="_blank" rel="noopener noreferrer" class="hover:text-forest-700 hover:underline inline-flex items-center gap-1">
+                    <span>Federal Reserve raises interest rates, citing persistent inflation</span>
+                    <span class="text-stone-400 group-hover:text-forest-700 text-[10px]">↗</span>
+                </a>
+            </td>
+            <td class="py-2.5 px-3 text-right whitespace-nowrap">
+                <span class="inline-block font-mono text-[10px] font-semibold text-stone-600 bg-linen-200/70 px-2 py-0.5 rounded border border-linen-300">Mahomet Daily</span>
             </td>
         </tr>
     
@@ -3217,12 +3217,12 @@
                     <div class="p-4 rounded-2xl bg-linen-50 border border-linen-200 space-y-2">
                         <div class="flex items-center justify-between">
                             <span class="font-bold text-forest-900">BTC-USD <span class="text-stone-500 font-normal text-xs">(Bitcoin)</span></span>
-                            <span class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.20%</span></span>
+                            <span class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+0.84%</span></span>
                         </div>
-                        <div class="text-2xl font-extrabold text-forest-900 font-mono">$49,875.00</div>
+                        <div class="text-2xl font-extrabold text-forest-900 font-mono">$49,833.00</div>
                         <div class="text-xs text-stone-600 flex justify-between">
-                            <span>20D Return: <span class="text-emerald-700 font-semibold">+5.21%</span></span>
-                            <span>5D Return: <span class="text-emerald-700 font-semibold">+3.94%</span></span>
+                            <span>20D Return: <span class="text-emerald-700 font-semibold">+4.93%</span></span>
+                            <span>5D Return: <span class="text-emerald-700 font-semibold">+3.66%</span></span>
                         </div>
                         <div class="pt-2 text-right">
                             <span class="text-xs px-2.5 py-1 rounded-full bg-linen-200 font-semibold text-forest-800">Digital Gold / High Beta Liquidity</span>
@@ -3232,12 +3232,12 @@
                     <div class="p-4 rounded-2xl bg-linen-50 border border-linen-200 space-y-2">
                         <div class="flex items-center justify-between">
                             <span class="font-bold text-forest-900">ETH-USD <span class="text-stone-500 font-normal text-xs">(Ethereum)</span></span>
-                            <span class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.25%</span></span>
+                            <span class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.00%</span></span>
                         </div>
-                        <div class="text-2xl font-extrabold text-forest-900 font-mono">$1,594.67</div>
+                        <div class="text-2xl font-extrabold text-forest-900 font-mono">$1,594.66</div>
                         <div class="text-xs text-stone-600 flex justify-between">
-                            <span>20D Return: <span class="text-emerald-700 font-semibold">+10.54%</span></span>
-                            <span>5D Return: <span class="text-emerald-700 font-semibold">+3.17%</span></span>
+                            <span>20D Return: <span class="text-emerald-700 font-semibold">+10.17%</span></span>
+                            <span>5D Return: <span class="text-emerald-700 font-semibold">+2.83%</span></span>
                         </div>
                         <div class="pt-2 text-right">
                             <span class="text-xs px-2.5 py-1 rounded-full bg-linen-200 font-semibold text-forest-800">Smart Contract / Tech Platform</span>
@@ -3247,12 +3247,12 @@
                     <div class="p-4 rounded-2xl bg-linen-50 border border-linen-200 space-y-2">
                         <div class="flex items-center justify-between">
                             <span class="font-bold text-forest-900">SOL-USD <span class="text-stone-500 font-normal text-xs">(Solana)</span></span>
-                            <span class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+1.01%</span></span>
+                            <span class="text-xs font-semibold"><span class="text-emerald-700 font-semibold">+0.49%</span></span>
                         </div>
-                        <div class="text-2xl font-extrabold text-forest-900 font-mono">$60.60</div>
+                        <div class="text-2xl font-extrabold text-forest-900 font-mono">$60.55</div>
                         <div class="text-xs text-stone-600 flex justify-between">
-                            <span>20D Return: <span class="text-emerald-700 font-semibold">+2.21%</span></span>
-                            <span>5D Return: <span class="text-emerald-700 font-semibold">+0.25%</span></span>
+                            <span>20D Return: <span class="text-emerald-700 font-semibold">+1.89%</span></span>
+                            <span>5D Return: <span class="text-rose-600 font-semibold">-0.06%</span></span>
                         </div>
                         <div class="pt-2 text-right">
                             <span class="text-xs px-2.5 py-1 rounded-full bg-linen-200 font-semibold text-forest-800">High Throughput / Speculative Beta</span>
@@ -3358,31 +3358,11 @@
                         
                         <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
                             <div class="flex items-center justify-between text-[11px]">
-                                <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">Mahomet Daily</span>
-                                <span class="text-stone-500 font-mono">Sat, 26 Dec 2026 04:32:03 GMT</span>
+                                <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">The Globe and Mail</span>
+                                <span class="text-stone-500 font-mono">Sat, 26 Dec 2026 10:08:34 GMT</span>
                             </div>
-                            <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
-                                Federal Reserve raises interest rates, citing persistent inflation
-                            </a>
-                        </div>
-                        
-                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
-                            <div class="flex items-center justify-between text-[11px]">
-                                <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">Nasdaq</span>
-                                <span class="text-stone-500 font-mono">Sat, 26 Dec 2026 10:08:00 GMT</span>
-                            </div>
-                            <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOSDN2a1BKVWNBMHJBYW5nV1pza2hEb0g3eXhIN20zMHpJMTY2UmdNMHA5cUlwU0FhMEJGWHZ5M2RjZXpiT1gyd19GRVlXUnl0TGJwczFJd2g2elhOQWhrdWx1ZHNPUWRRbkh3WVpkdEdYaTRpNktKZWNjV3BwWHg3YnJCSjBVeTFkc3JHR052OEdiOEFHOGNnVEVIRXp4QkZKbE4ycDBHRGhxX0FoX0NCQQ?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
+                            <a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxPS1Bsa3NpZ0dDX01JMk1vUG5DbjhYQlcxNlpxNFZhWG51ejYyckdGTkV5WHlXUVp4MkM3bGhtV0pxdzlzUkZoQk9DZExsN3hraE9VNzJLWThGV19tREFfYktIam81ZFhQUzVTS1MzTWRSdlVfdGE2WHBZVFFaaU1FVUxEU3FfaW83YTlXWXZxR1hudFZwelVudnFqQlFCd1ZwMWR4MDZETjlOODhkS0dsNGhMd2p4dnh6Z0cwSkpEOFIzRDZVTlNTdFZsbUxMdEFlcUNMMDZQdWYxSTFBb19QTjZNUWdaVmtpZ2gyaG1EUGstQ0VObURkWXJYa0NTdXNHNGY5SDJoWQ?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
                                 The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy
-                            </a>
-                        </div>
-                        
-                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
-                            <div class="flex items-center justify-between text-[11px]">
-                                <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">TheStreet</span>
-                                <span class="text-stone-500 font-mono">Sat, 26 Dec 2026 19:03:00 GMT</span>
-                            </div>
-                            <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPckhUOTlsU1BWcGJEbEVyUU9vVHpPOF92QklRSmxFTlEzTlo3ZEgxRTJObTZpUVJkd1JJY2R0UTZpbmpFTHZjNXFyZFNEVkI2ZmNhVWR3RDF2UlBIR2dXR3BiU1hiN1E1QmhJcldlRFI3R0hULU5lcjNmZngwRk55M0NIa1BVdmprYUFJ?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
-                                Bank of America’s year-end data exposes big U.S. economy surprise
                             </a>
                         </div>
                         
@@ -3398,11 +3378,31 @@
                         
                         <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
                             <div class="flex items-center justify-between text-[11px]">
+                                <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">Coinpaper</span>
+                                <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 20:44:43 GMT</span>
+                            </div>
+                            <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
+                                US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost?
+                            </a>
+                        </div>
+                        
+                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
+                            <div class="flex items-center justify-between text-[11px]">
                                 <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">SteelRadar</span>
                                 <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 08:05:04 GMT</span>
                             </div>
                             <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
                                 The Fed is expected to continue raising interest rates in 2027
+                            </a>
+                        </div>
+                        
+                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
+                            <div class="flex items-center justify-between text-[11px]">
+                                <span class="font-bold text-forest-800 bg-linen-200 px-2 py-0.5 rounded-md">AP News</span>
+                                <span class="text-stone-500 font-mono">Sat, 26 Dec 2026 09:00:00 GMT</span>
+                            </div>
+                            <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-forest-700 leading-snug">
+                                Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight
                             </a>
                         </div>
                         
@@ -3488,26 +3488,6 @@
                         
                         <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-indigo-600/40 transition-all">
                             <div class="flex items-center justify-between text-[11px]">
-                                <span class="font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200">CoinDesk</span>
-                                <span class="text-stone-500 font-mono">Sat, 26 Dec 2026 17:30:00 GMT</span>
-                            </div>
-                            <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-indigo-800 leading-snug">
-                                Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds
-                            </a>
-                        </div>
-                        
-                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-indigo-600/40 transition-all">
-                            <div class="flex items-center justify-between text-[11px]">
-                                <span class="font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200">TradingView</span>
-                                <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 12:06:11 GMT</span>
-                            </div>
-                            <a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWG9JRDd5Rk5Jd2JmeFlST0xReVhMOGRzYW5EaVZkLUV5QVV0SUhpUTVHRlF0bGZhQXFOTE1mblhCSkw2MGJCX3BhLUQ5bEkzZkFXTDExbkRmd1h2alhkM0tIUEpCd3VtQnJRUmhUQXFVM0dmWE9xSlFlbHNGeUllZUNLNVp3ZkVLY3FPRXdabW56R3lxUWVNMjZiQnYzd2F4M21nbDJLWGQzT3RwM3ZGUFVyUkF2WDdTR2dUSXY1QUJNRUJnT05zVU5udmFLMVhmYVhySWpualVoNGY2TW1DY2MxLVdqZkdZSUE?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-indigo-800 leading-snug">
-                                Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money
-                            </a>
-                        </div>
-                        
-                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-indigo-600/40 transition-all">
-                            <div class="flex items-center justify-between text-[11px]">
                                 <span class="font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200">Crypto News</span>
                                 <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 10:53:51 GMT</span>
                             </div>
@@ -3528,11 +3508,31 @@
                         
                         <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-indigo-600/40 transition-all">
                             <div class="flex items-center justify-between text-[11px]">
+                                <span class="font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200">The Block</span>
+                                <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 18:59:19 GMT</span>
+                            </div>
+                            <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-indigo-800 leading-snug">
+                                Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown
+                            </a>
+                        </div>
+                        
+                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-indigo-600/40 transition-all">
+                            <div class="flex items-center justify-between text-[11px]">
                                 <span class="font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200">24/7 Wall St.</span>
                                 <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 13:01:00 GMT</span>
                             </div>
                             <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXlPMWp5MENzRXRIUjAzQzF0TnA3alFzY0V0UHVsdWRPbE5ILWgtdU9BWUZBcHN2MXVTdlVFeWVMT3lTMWVHWDk2Z2drMm81V2pOdm1Rek1LSzExdmFoREZuVWVJb1hqQkFTdFRES2oxdl8wNFRyQWpad0R4Q1U0TWE5a0tRY0tYR2tUVEZDeHJiaktXWnlQZTh4T2hOWk9Vb0lVTjNfT3lxVGtUUmNuTXdYWi0ySTZGY3h6LW14ZWxpX0pQMUFQaWFfa1EyX29UTTd2d3RmaGhvYV9JTFlXcEtMeGJCRU0?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-indigo-800 leading-snug">
                                 Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?
+                            </a>
+                        </div>
+                        
+                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-indigo-600/40 transition-all">
+                            <div class="flex items-center justify-between text-[11px]">
+                                <span class="font-bold text-indigo-900 bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200">Benzinga</span>
+                                <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 13:50:11 GMT</span>
+                            </div>
+                            <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnRCeVBKUUptRE5YNmNIaVAxUm1ScndvaWdNbWxlYWNEaVpieUZNMnM3RC0tZmlfY21wS0Q3VHZ3ZWZBMnUtVEdTNGN6RlVLQ012dGliNFVaZEt3d2d2c2dLZ1NDN3FLVlZuSGQyWkFQNGw5ZkhUQlBmeWxMQWlnZEJ5cTFYV0p3b0t5Z0l0MDNUaW9ScXVDV0dlUkY?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-indigo-800 leading-snug">
+                                Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto
                             </a>
                         </div>
                         
@@ -3553,16 +3553,6 @@
                         
                         <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
                             <div class="flex items-center justify-between text-[11px]">
-                                <span class="font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">Kompas.com</span>
-                                <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 10:29:00 GMT</span>
-                            </div>
-                            <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0dzOTQ0U3R3b3Zpd0lPdkpHN2hHRXJiYmdtZlVtY3plc1VZVDNuMG5jTjhubWx6cmNEdEt5WG9VcER0bVoyVVE0QWxOWTBrdHRiSGZ6cFMwUUNtV0U0amY5YnRtVV95Ukx3bGxjMWlOb2ZFaUFpQXBFVVl6VHZldnNWRkE4a3VtWXJaMkRuU3MwMEl3OE5KWjE0dE42LXlLSXVTTFd0Z0hVWnRmTEhjNld1QUpqZ3FfYUxfY21vRks4b1U?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-emerald-700 leading-snug">
-                                IHSG Diprediksi Bergerak Terbatas pada Pekan Terakhir 2026, Ini Proyeksinya
-                            </a>
-                        </div>
-                        
-                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
-                            <div class="flex items-center justify-between text-[11px]">
                                 <span class="font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">Infobanknews</span>
                                 <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 02:15:00 GMT</span>
                             </div>
@@ -3578,6 +3568,16 @@
                             </div>
                             <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOajJVSEpSS21iZl9PZ0dfMlRLYmtWTG92R05lX1ZWazZOdngybjY0MkxqXzhnQVpyNnk0SUlzdUhsZGdhNUtGSnRndTdCMDlyRVJxTnJTSXBZd180X0hRNks4OWhBaHVmTWFFVGlVaHEyUGlfVWVESXNmRDVCRXQ0T2g2NHY1bVFKTDdRYkdPRFVPZ0hmTWU4bzVMcW40OVAzenhRa0hoYWFYTGV2SWRqRE14X0Etbkt50gGwAUFVX3lxTFA5MDA1UW1TaXAtN0VmR1lzNVd1RHRfYVBxOTRobzAtVGU1bmR5bHdPckg1NXN1cEJqOW83Y1ZNYnVHUmFxRmtINjc2SzQ4enMzdzJsbTU2NVU2WTlWQ2VyVXRYei11R3M0cG5PZ1VXZE5iaHR0eU9RN082Z1FoQWhrM2RoLWRWUWRab3l2UkM1ZDFLMXVwQ3pvZUl1Ulo4YXZIakNKU1FQTG45bWE0ZGoz?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-emerald-700 leading-snug">
                                 IHSG Masih Menghadapi Tekanan dan Berpotensi Konsolidasi pada Pekan Terakhir 2026
+                            </a>
+                        </div>
+                        
+                        <div class="p-3.5 rounded-xl bg-linen-50 border border-linen-200 space-y-1.5 hover:border-forest-600/40 transition-all">
+                            <div class="flex items-center justify-between text-[11px]">
+                                <span class="font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">Pontianak Post</span>
+                                <span class="text-stone-500 font-mono">Sun, 27 Dec 2026 17:11:04 GMT</span>
+                            </div>
+                            <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDVLT1FIUVoxMjVmcEtjY3plTWtqcUNKbFozQlA3cmlTeEFUZUQxNXBnMS12bGtWbV8wd2NwaWIwMUpmWTQwcGhvTnZSZm91TEpsdl9seFpWd1dXY0lyMlZubTFPRHZZVlYxOVVJSm0yeHpaMDA4M1dENmxqYW1OMFJvYmIwZlNXazQ4NWxsOTRDcEpfMmJVSHlLQ1pWZlNRS1dicG9tNVlibk1lM1BydNIBtgFBVV95cUxOZVllTkZZb1p5TTZ6RHBfM2lpU2U5UDAtS3lXWXRnU1kzOEE3VElzYThaMVI0SWZ3dHdDbE1JNllmanRHWWItbkVXbTJsMm1rZU5MRi16MkZvd2hrU2NTdUxaeWpldmN1cmVmWUloMFltUkNaVlF3M3pwTEVQYXRmOVdrMERHSVAtSXVycEVOdEtReWtTMjM5NVQ0aC1GcVdCQ0ppYjJjQ2k2U0twelRkcDVWMkY3UQ?oc=5" target="_blank" rel="noopener noreferrer" class="block font-semibold text-xs text-stone-900 hover:text-emerald-700 leading-snug">
+                                Saham Big Banks Berpeluang Jadi Motor Window Dressing IHSG
                             </a>
                         </div>
                         
@@ -3633,16 +3633,16 @@
                         <span class="text-stone-600">Jadwal Kalender Terkonversi DST (WIB) &bull; Dinamika Pasar & Sentimen Terkalibrasi &bull; Feed Disinkronkan</span>
                     </div>
                     <div class="text-[11px] font-mono text-stone-500">
-                        Sinkronisasi Terakhir: <b>Sunday, 27 December 2026 · 23:33 WIB</b>
+                        Sinkronisasi Terakhir: <b>Monday, 28 December 2026 · 03:57 WIB</b>
                     </div>
                 </div>
 
                 <div class="relative">
                     <pre id="wa-text-content" class="p-6 rounded-2xl bg-linen-50 border border-linen-300 text-stone-800 text-xs sm:text-sm font-mono whitespace-pre-wrap leading-relaxed max-h-[600px] overflow-y-auto">Global Market Review
-(Penutupan Wall Street: Jumat, 25 Desember 2026 | disusun Minggu, 27 Desember 2026 23:33 WIB)
+(Penutupan Wall Street: Jumat, 25 Desember 2026 | disusun Senin, 28 Desember 2026 03:57 WIB)
 
 Ekuitas AS naik
-↳ Berita terkait: Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. (The Motley Fool)
+↳ Berita terkait: Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street (Nasdaq)
 ↓
 Nasdaq (QQQ +0.53%) & S&P 500 (SPY +0.79%).
 Sektor Terkuat: XLC +1.21%, XLRE +1.19%
@@ -3652,13 +3652,13 @@ Minyak Mentah Turun
 ↳ Berita terkait: Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand (FXEmpire)
 Minyak WTI US$ 80.63 / barel (1D -0.81%, 20D -3.6%)
 ↓
-Pasar Kripto: Bitcoin naik
-BTC US$ 49,875 (+1.20%), ETH US$ 1,595 (+1.25%), SOL US$ 60.60 (+1.01%)
+Pasar Kripto: Bitcoin bergerak datar
+BTC US$ 49,833 (+0.84%), ETH US$ 1,595 (+1.00%), SOL US$ 60.55 (+0.49%)
 ↳ Berita terkait: Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? (24/7 Wall St.)
 ↓
 Yield, Dollar & Emas
 US 10Y Yield bergerak datar ke 5.028% (+0.0 bp 1D); DXY 106.06 (-0.29%, turun)
-↳ Berita terkait: Euro Tests Break Below 1.07 Dollars as U.S. Long-Term Yields Near 5% Stall Dollar Buying (BigGo Finance)
+↳ Berita terkait: Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks (www.stonex.com)
 Emas Spot US$ 3,637.0 / troy oz (-9.62% 1D, +3.3% 20D)
 ↳ Berita terkait: Gold prices in Egypt fall EGP 180 in one week: Gold Bullion (Daily News Egypt)
 
@@ -3671,9 +3671,9 @@ LIKUIDITAS THE FED (H.4.1 BALANCE SHEET)
 
 ━━━━━━━━━━━━━━━━━━━━━
 DINAMIKA PASAR KRIPTO
-• Bitcoin (BTC): US$ 49,875 (1D: +1.20%) | 20D: +5.21%
-• Ethereum (ETH): US$ 1,595 (1D: +1.25%)
-• Solana (SOL): US$ 60.60 (1D: +1.01%)
+• Bitcoin (BTC): US$ 49,833 (1D: +0.84%) | 20D: +4.93%
+• Ethereum (ETH): US$ 1,595 (1D: +1.00%)
+• Solana (SOL): US$ 60.55 (1D: +0.49%)
 • Status Altseason: Dominasi Bitcoin Kuat (Altseason Tertahan) [Rasio ETH/BTC: 0.0320]
 • Berita Kripto & Web3:
 • Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? (24/7 Wall St.)
@@ -3706,7 +3706,7 @@ TRANSMISI KE PASAR MODAL INDONESIA
 ━━━━━━━━━━━━━━━━━━━━━
 SUMBER
 • Data pasar: Yahoo Finance (yfinance); emas spot: FXRatesAPI; neraca & suku bunga: FRED (St. Louis Fed)
-• Berita yang dikutip: 24/7 Wall St., Crypto News, The Motley Fool, Daily News Egypt, FXEmpire, BigGo Finance, Infobanknews
+• Berita yang dikutip: 24/7 Wall St., Crypto News, The Motley Fool, Daily News Egypt, FXEmpire, www.stonex.com, Nasdaq, Infobanknews
 
 ━━━━━━━━━━━━━━━━━━━━━
 ⚠️ Disclaimer: Ringkasan makroekonomi ini disusun untuk tujuan riset internal dan pemantauan pasar modal, bukan merupakan rekomendasi atau ajakan transaksi investasi.
@@ -3724,10 +3724,10 @@ Disusun oleh studikarangsambung-market pulse engine</pre>
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div class="text-xs text-sage-200 space-y-1">
                 <div><b class="text-white">Sumber Data Pasar & Neraca:</b> Yahoo Finance (US Equities, Yields, Commodities), FRED (Federal Reserve St. Louis), FXRatesAPI (London Spot Gold), Binance API</div>
-                <div class="text-[11px] text-sage-300"><b class="text-sprout">Sumber Berita Makro Hari Ini:</b> Mahomet Daily, Nasdaq, TheStreet, Latin Times, SteelRadar, Hürriyet Daily News, Greenpeace, Morningstar</div>
+                <div class="text-[11px] text-sage-300"><b class="text-sprout">Sumber Berita Makro Hari Ini:</b> The Globe and Mail, Latin Times, Coinpaper, SteelRadar, AP News, Mahomet Daily, Greenpeace, Morningstar</div>
             </div>
             <div class="text-xs text-sage-300 font-mono">
-                Pembaruan: <span class="text-sprout">Sunday, 27 December 2026 · 23:33 WIB</span>
+                Pembaruan: <span class="text-sprout">Monday, 28 December 2026 · 03:57 WIB</span>
             </div>
         </div>
     </footer>
